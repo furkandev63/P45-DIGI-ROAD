@@ -3,7 +3,11 @@
 v1.0 · 29.12.2026
 
 Yerel çalışan Flask + SQLite prototipi. Kurgusal KOBİ profillerinde 18 sorudan 6 boyut puanı hesaplar, sektöre ve ülkeye göre uyarlanmış olgunluğu gerekçelendirir, öncelikli yatırım eylemlerini üretir ve durumlarını kaydeder.
+## Canlı Prototip
 
+https://furkandev34.pythonanywhere.com
+
+DIGI-ROAD, PythonAnywhere üzerinde yayımlanmıştır. Uygulama eğitim amaçlıdır ve kurgusal şirket verileri içerir.
 ## Windows / VS Code kurulum (Python 3.10 veya üstü; 3.12 ile test edildi)
 1. ZIP'i tamamen çıkarın (ZIP içinden çalıştırmayın).
 2. VS Code > File > Open Folder ile **DIGI-ROAD** klasörünü açın.
