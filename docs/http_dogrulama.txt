@@ -1,0 +1,10 @@
+PASS: local HTTP server launched; login valid and dashboard loaded.
+PASS: GET /companies/1 -> HTTP 200, 11692 bytes
+PASS: GET /companies/2 -> HTTP 200, 10774 bytes
+PASS: GET /companies/3 -> HTTP 200, 6178 bytes
+PASS: GET /companies/1/survey -> HTTP 200, 19734 bytes
+PASS: GET /method -> HTTP 200, 3734 bytes
+PASS: GET /static/style.css -> HTTP 200, 9852 bytes
+PASS: GET /static/app.js -> HTTP 200, 1073 bytes
+PASS: GET /companies/1/export/1 -> HTTP 200, 1134 bytes
+Browser visual check: NOT run. Chromium executable is unavailable; browser download blocked (403). HTML routes tested via actual local HTTP and Flask test client.

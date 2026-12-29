@@ -1,0 +1,30 @@
+test_TV01_seed_and_compare (test_app.DigiRoadTests.test_TV01_seed_and_compare)
+TV-01: three distinct seeded profiles and comparison page. ... ok
+test_TV02_formula (test_app.DigiRoadTests.test_TV02_formula)
+TV-02: independently calculated 50/100 and weighted nonuniform case. ... ok
+test_TV03_limits (test_app.DigiRoadTests.test_TV03_limits)
+TV-03: zero and maximum bounds, complete versus no roadmap. ... ok
+test_TV04_invalid_answers (test_app.DigiRoadTests.test_TV04_invalid_answers)
+TV-04: incomplete, out-of-range, and invalid numeric responses rejected. ... ok
+test_TV05_localization (test_app.DigiRoadTests.test_TV05_localization)
+TV-05: sector/country change prompts and weight while common score stays fixed. ... ok
+test_TV06_priority (test_app.DigiRoadTests.test_TV06_priority)
+TV-06: independently computed priority, phase, descending rank. ... ok
+test_TV07_create_assessment_history (test_app.DigiRoadTests.test_TV07_create_assessment_history)
+TV-07: new evaluation is recorded without overwriting prior answers. ... ok
+test_TV08_action_persistence (test_app.DigiRoadTests.test_TV08_action_persistence)
+TV-08: progress changes survive a new connection and a new app. ... ok
+test_TV09_role_and_csrf (test_app.DigiRoadTests.test_TV09_role_and_csrf)
+TV-09: guest redirect, wrong password, write boundary, CSRF validation. ... ok
+test_TV10_create_company (test_app.DigiRoadTests.test_TV10_create_company)
+TV-10: profile validation, successful creation and first evaluation. ... ok
+test_TV11_csv_export (test_app.DigiRoadTests.test_TV11_csv_export)
+TV-11: readable UTF-8 CSV with six dimensions and correct company restriction. ... ok
+test_TV12_response_time (test_app.DigiRoadTests.test_TV12_response_time)
+TV-12: local test client response for each of the three scenarios under 2 seconds. ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.410s
+
+OK
+TV-12 local response seconds: 0.0146, 0.0012, 0.0013
