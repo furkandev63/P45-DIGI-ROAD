@@ -20,8 +20,8 @@ class DigiRoadTests(unittest.TestCase):
         r=self.c.post('/login',data={'csrf':self.token(),'username':user,'password':pw},follow_redirects=True)
         self.assertEqual(r.status_code,200)
     def sql(self,query,params=()):
-    with closing(sqlite3.connect(self.path)) as db:
-        return db.execute(query,params).fetchall()
+        with closing(sqlite3.connect(self.path)) as db:
+            return db.execute(query,params).fetchall()
     def test_TV01_seed_and_compare(self):
         """TV-01: three distinct seeded profiles and comparison page."""
         self.login(); r=self.c.get('/')
